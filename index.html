@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎀 Hello Kitty World</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            min-height: 100vh;
+            background:
+                linear-gradient(rgba(255, 182, 213, 0.48),
+                                rgba(255, 220, 235, 0.62)),
+                url('image/OIP.webp') center center / cover fixed no-repeat;
+            color: #a83270;
+        }
+
+        .navbar {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(12px);
+            padding: 18px 8%;
+            border-bottom: 2px solid #ffadd4;
+        }
+
+        .navbar-brand {
+            color: #ff4f9a !important;
+            font-size: 27px;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: #d63384 !important;
+            font-weight: bold;
+            margin-left: 15px;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .hero-content {
+            background: rgba(255, 255, 255, 0.70);
+            backdrop-filter: blur(10px);
+            border: 3px solid white;
+            border-radius: 35px;
+            padding: 55px 35px;
+            max-width: 750px;
+            width: 100%;
+            box-shadow: 0 10px 40px rgba(255, 80, 160, 0.25);
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            color: #ff4f9a;
+            font-weight: 900;
+            text-shadow: 2px 3px white;
+        }
+
+        .hero p {
+            color: #a83270;
+            font-size: 20px;
+            line-height: 1.8;
+            margin: 25px 0;
+        }
+
+        .btn-pink {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff4f9a, #ff91c5);
+            color: white;
+            padding: 17px 45px;
+            border-radius: 50px;
+            font-size: 21px;
+            font-weight: bold;
+            text-decoration: none;
+            box-shadow: 0 6px 15px rgba(255, 79, 154, 0.35);
+            transition: 0.3s;
+        }
+
+        .btn-pink:hover {
+            color: white;
+            transform: translateY(-5px);
+            background: #e93687;
+        }
+
+        .cute-links {
+            margin-top: 35px;
+        }
+
+        .cute-links a {
+            color: #e93687;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 12px;
+        }
+
+        .cute-links a:hover {
+            color: #ff69b4;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #a83270;
+            background: rgba(255,255,255,0.55);
+        }
+
+        @media (max-width: 576px) {
+            .hero-content {
+                padding: 35px 20px;
+            }
+
+            .hero p {
+                font-size: 17px;
+            }
+
+            .navbar {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">🎀 Hello Kitty World</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">🏠 Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.php">💗 About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="movies.php">🎬 Movies</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.php">✨ Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+
+            <h1>🎀 Hello Kitty World 🎀</h1>
+
+            <p>
+                Welcome to the sweetest place on the internet! 💖
+                <br>
+                A magical world full of fun, friendship, happiness,
+                and endless cuteness awaits you! 🎀✨
+                <br>
+                Explore our adorable website, play exciting games,
+                take fun baking quizzes, watch your favorite Hello Kitty
+                movies, and discover lots of sweet surprises along
+                the way!
+                <br>
+                Whether you're here to relax, have fun, learn something
+                new, or simply enjoy the lovely Hello Kitty world,
+                there's always something special waiting for you.
+                <br>
+                So come along, spread kindness, share smiles, make
+                wonderful memories, and let every moment be filled
+                with sweetness, laughter, and joy! 🍓💕
+            </p>
+
+            <a href="login.php" class="btn-pink">
+                ✨ Enter & Play ✨
+            </a>
+
+            <div class="cute-links">
+                <a href="about.php">📖 About Us</a>
+                <a href="movies.php">🎬 Movies</a>
+            </div>
+
+            <p style="font-size:15px; margin-bottom:0;">
+                Made with 🎀 and lots of love 💕
+            </p>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Hello Kitty World | Made with 💗
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
